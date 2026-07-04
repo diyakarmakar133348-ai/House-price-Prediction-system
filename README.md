@@ -151,7 +151,8 @@ Feel free to fork the repository and submit a pull request.
 📜 License
 This project is for educational purposes only. You are free to use, modify, and distribute it with proper attribution.
 
-👩‍💻 Author
-Diya Karmakar – GitHub
+
+👩‍💻Author:
+Diya Karmakar
 
 
